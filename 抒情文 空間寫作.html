@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>抒情文寫作：從回憶到省思</title>
+    <!-- 載入 Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 使用 Inter 字體作為默認字體 */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        :root {
+            --color-primary: #f97316; /* 橙色 600 */
+            --color-secondary: #fcd34d; /* 黃色 300 */
+            --color-text: #1f2937; /* 深灰 */
+        }
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            color: var(--color-text);
+            background-color: #f9fafb; /* 淺白背景 */
+        }
+        /* 自定義卡片樣式 */
+        .card {
+            @apply p-6 bg-white rounded-xl shadow-lg transition duration-300 hover:shadow-xl;
+        }
+        /* 區塊標題樣式 */
+        .section-title {
+            @apply text-3xl md:text-4xl font-extrabold mb-6 mt-10 border-b-4 border-[var(--color-primary)] pb-2 inline-block;
+        }
+        /* 引用/重點樣式 */
+        .quote-block {
+            @apply border-l-4 border-yellow-500 bg-yellow-50 p-4 rounded-lg italic text-gray-700 my-6;
+        }
+        /* 步驟編號樣式 */
+        .step-number {
+            @apply w-10 h-10 flex items-center justify-center rounded-full font-bold text-white shadow-md mr-4 flex-shrink-0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="max-w-4xl mx-auto p-4 sm:p-8">
+
+        <!-- 標題區塊 -->
+        <header class="text-center py-10">
+            <h1 class="text-5xl md:text-6xl font-black mb-3 leading-tight" style="color:var(--color-primary);">
+                <span class="text-4xl align-top">📘</span> 抒情文寫作：從回憶到省思
+            </h1>
+            <p class="text-xl text-gray-600 mb-6">
+                <span class="font-bold">主題</span>：從「奶奶家的廚房」學會抒情文的四步曲
+            </p>
+            <div class="inline-block px-4 py-2 bg-indigo-100 text-indigo-800 rounded-full font-semibold text-sm shadow-inner">
+                📗 適用對象：高中國文寫作課
+            </div>
+        </header>
+
+        <!-- 設計理念與引言 -->
+        <div class="card my-8">
+            <h2 class="text-2xl font-bold mb-3 text-gray-700">📙 設計理念</h2>
+            <p class="mb-4 text-lg">
+                以任務導向引導學生<span class="font-bold">「從經驗出發 → 情感深化 → 省思昇華」</span>
+            </p>
+            <div class="quote-block bg-orange-50 border-orange-400">
+                <p class="text-xl font-medium">
+                    「抒情文最動人之處，不在故事，而在變化。」
+                </p>
+                <footer class="mt-2 text-sm text-right">—《高三作文秘笈本》</footer>
+            </div>
+        </div>
+
+
+        <!-- 一、抒情文的靈魂：情感的變化 -->
+        <section>
+            <h2 class="section-title">
+                <span class="text-2xl align-middle">🩵</span> 一、抒情文的靈魂：情感的變化
+            </h2>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-3">💡 意涵說明</h3>
+                <ul class="list-disc list-inside space-y-2 ml-4 mb-6">
+                    <li>敘事文強調「事件的發展」，抒情文強調「情感的轉折」。</li>
+                    <li>事件是外在的，<span class="font-bold">情感的變化</span>才是內在的核心。</li>
+                </ul>
+
+                <h3 class="text-xl font-semibold mb-3">🪶 例句對比（轉折是重點）</h3>
+                <div class="grid md:grid-cols-2 gap-4 text-lg">
+                    <div class="p-4 rounded-lg bg-gray-100">
+                        <p class="font-bold mb-1 text-gray-600">敘事文</p>
+                        <p>我常在奶奶家的廚房幫忙切菜。</p>
+                    </div>
+                    <div class="p-4 rounded-lg bg-red-100 border-l-4 border-red-500">
+                        <p class="font-bold mb-1 text-red-700">抒情文（強調變化）</p>
+                        <p>小時候，我嫌廚房油煙太重；長大後，那味道卻成了我最深的想念。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 二、抒情文四步驟 -->
+        <section>
+            <h2 class="section-title">
+                <span class="text-2xl align-middle">🩷</span> 二、抒情文四步驟
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                
+                <!-- 步驟 1 -->
+                <div class="card" style="border-top: 5px solid #3b82f6;">
+                    <div class="step-number bg-blue-500">1</div>
+                    <h3 class="font-bold text-lg mb-2">① 引發回憶</h3>
+                    <p class="text-sm">目標：找出有情感的場景</p>
+                    <p class="text-sm mt-2 text-blue-700">引導：你最懷念哪個地方？那裡的氣味、顏色、聲音是什麼？</p>
+                </div>
+
+                <!-- 步驟 2 -->
+                <div class="card" style="border-top: 5px solid #10b981;">
+                    <div class="step-number bg-green-500">2</div>
+                    <h3 class="font-bold text-lg mb-2">② 描寫空間</h3>
+                    <p class="text-sm">目標：讓畫面活起來</p>
+                    <p class="text-sm mt-2 text-green-700">技巧：用五感（視覺、聽覺、嗅覺、觸覺、味覺）呈現細節。</p>
+                </div>
+
+                <!-- 步驟 3 -->
+                <div class="card" style="border-top: 5px solid #f59e0b;">
+                    <div class="step-number bg-yellow-500">3</div>
+                    <h3 class="font-bold text-lg mb-2">③ 指出變化</h3>
+                    <p class="text-sm">目標：讓故事有轉折</p>
+                    <p class="text-sm mt-2 text-yellow-700">引導：過去與現在的不同？人、物或自己的心有何改變？</p>
+                </div>
+
+                <!-- 步驟 4 -->
+                <div class="card" style="border-top: 5px solid #ef4444;">
+                    <div class="step-number bg-red-500">4</div>
+                    <h3 class="font-bold text-lg mb-2">④ 抒發省思與收尾</h3>
+                    <p class="text-sm">目標：讓情感沉澱</p>
+                    <p class="text-sm mt-2 text-red-700">引導：我學到了什麼？我想對那段回憶說什麼？</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 步驟拆解 -->
+        <section class="mt-12 space-y-8">
+            
+            <!-- 步驟一：描寫空間 -->
+            <div class="card bg-lime-50">
+                <h3 class="text-2xl font-bold mb-4 text-green-700">
+                    <span class="text-xl align-middle">💚</span> 三、第一步：描寫空間
+                </h3>
+                <div class="quote-block border-green-400 bg-green-50">
+                    「先讓畫面出現，情感才會流出。」
+                    <footer class="mt-2 text-sm text-right">—《在寫作中旅行》</footer>
+                </div>
+
+                <p class="text-lg font-semibold mt-4">🌿 引導練習</p>
+                <p class="mb-4">請學生閉上眼睛，描述奶奶家的廚房：光線是黃的還是白的？聽到什麼聲音？（湯滾聲、炒菜聲）聞到什麼氣味？（油蔥香、滷肉香）</p>
+
+                <p class="text-lg font-semibold mt-4">🪶 範例</p>
+                <div class="p-3 bg-white rounded-md shadow-inner text-gray-700">
+                    「奶奶家的廚房總是亮著一盞昏黃的燈，油煙在空氣裡繞出一圈圈的光。」
+                </div>
+            </div>
+
+            <!-- 步驟二：指出變化 -->
+            <div class="card bg-amber-50">
+                <h3 class="text-2xl font-bold mb-4 text-yellow-700">
+                    <span class="text-xl align-middle">💛</span> 四、第二步：指出變化
+                </h3>
+                <div class="quote-block border-yellow-400 bg-yellow-50">
+                    「讓時間流動中的情感轉折被看見，文章才會有深度。」
+                    <footer class="mt-2 text-sm text-right">—《高三作文秘笈本》</footer>
+                </div>
+
+                <p class="text-lg font-semibold mt-4">💡 變化的類型</p>
+                <ul class="list-disc list-inside space-y-1 ml-4 text-gray-700">
+                    <li>時間的變化（過去／現在）</li>
+                    <li>人物的變化（奶奶變老／離開）</li>
+                    <li>自我的變化（從嫌棄到感謝）</li>
+                </ul>
+
+                <p class="text-lg font-semibold mt-4">🪶 範例</p>
+                <div class="p-3 bg-white rounded-md shadow-inner text-gray-700">
+                    「小時候我總嫌油煙味重，長大後卻想再聞一次那熟悉的香氣。」
+                </div>
+            </div>
+
+            <!-- 步驟三：抒發情感與省思 -->
+            <div class="card bg-sky-50">
+                <h3 class="text-2xl font-bold mb-4 text-blue-700">
+                    <span class="text-xl align-middle">💙</span> 五、第三步：抒發情感與省思
+                </h3>
+                <div class="quote-block border-blue-400 bg-blue-50">
+                    「真正的創作，始於感受，終於省思。」
+                    <footer class="mt-2 text-sm text-right">—《在寫作中旅行》</footer>
+                </div>
+
+                <p class="text-lg font-semibold mt-4">🌿 寫出「省思」的三個技巧</p>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full bg-white rounded-lg shadow-md mt-3 text-sm">
+                        <thead class="bg-gray-200">
+                            <tr>
+                                <th class="p-3 text-left font-bold rounded-tl-lg">技巧</th>
+                                <th class="p-3 text-left font-bold">說明</th>
+                                <th class="p-3 text-left font-bold rounded-tr-lg">例句</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b hover:bg-gray-50">
+                                <td class="p-3">由自己轉向普遍</td>
+                                <td class="p-3">把個人情感升華成共感</td>
+                                <td class="p-3 text-orange-600">「成長，是學會回報愛的過程。」</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50">
+                                <td class="p-3">用對比展現體悟</td>
+                                <td class="p-3">過去 vs 現在</td>
+                                <td class="p-3 text-orange-600">「曾經嫌熱，如今卻懷念那股熱氣。」</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-3">用象徵收尾</td>
+                                <td class="p-3">用物件寄託情感</td>
+                                <td class="p-3 text-orange-600">「那口鍋靜靜掛著，像奶奶留下的叮嚀。」</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="text-lg font-semibold mt-6">🪶 省思段示範</p>
+                <div class="p-4 bg-blue-100 rounded-md border-l-4 border-blue-500 text-gray-800 italic">
+                    <p>長大以後，我才懂，奶奶的廚房不只是做飯的地方。</p>
+                    <p>她從不說「我愛你」，只會問：「要不要再添一碗？」</p>
+                    <p>我這才明白，愛不一定要說出口，它可以是湯匙輕敲鍋沿的聲音。</p>
+                </div>
+            </div>
+
+            <!-- 步驟四：結尾 -->
+            <div class="card bg-purple-50">
+                <h3 class="text-2xl font-bold mb-4 text-purple-700">
+                    <span class="text-xl align-middle">💜</span> 六、第四步：結尾——讓情感留下餘韻
+                </h3>
+                <div class="quote-block border-purple-400 bg-purple-50">
+                    「結尾不提新觀點，而是整合前文情感，讓文字開光。」
+                    <footer class="mt-2 text-sm text-right">—《高三作文秘笈本》</footer>
+                </div>
+
+                <p class="text-lg font-semibold mt-4">💡 三種常見寫法</p>
+                <ul class="list-disc list-inside space-y-2 ml-4 mb-6 text-gray-700">
+                    <li><span class="font-bold">回扣開頭法</span>：呼應最初場景。「那股油蔥香早已散去，卻照亮我回家的方向。」</li>
+                    <li><span class="font-bold">提煉感悟法</span>：凝縮主題意義。「我終於明白，廚房是愛開始的地方。」</li>
+                    <li><span class="font-bold">象徵意象法</span>：用物件留下餘韻。「那口鍋依然掛著，像沉默的見證者。」</li>
+                </ul>
+                
+                <p class="text-lg font-semibold mt-4">🪶 完整結尾示範</p>
+                <div class="p-4 bg-purple-100 rounded-md border-l-4 border-purple-500 text-gray-800 italic">
+                    <p>每次回家經過那扇老舊的廚房門，</p>
+                    <p>我仍會聞到那股熟悉的香氣。</p>
+                    <p>也許愛就是這樣吧——不說話，卻一直都在。</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 七、如何區分「省思」與「結尾」 -->
+        <section>
+            <h2 class="section-title text-red-600 border-red-600">
+                <span class="text-2xl align-middle">🧡</span> 七、如何區分「省思」與「結尾」
+            </h2>
+            <div class="card">
+                <p class="text-center font-bold text-xl mb-4 text-red-700">✏️ 省思是情感的高點，結尾是情感的餘韻。</p>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full bg-white rounded-lg shadow-md border border-gray-200">
+                        <thead class="bg-red-50">
+                            <tr>
+                                <th class="p-3 text-left font-bold">項目</th>
+                                <th class="p-3 text-left font-bold">省思段</th>
+                                <th class="p-3 text-left font-bold">結尾段</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b hover:bg-gray-50">
+                                <td class="p-3 font-medium">功能</td>
+                                <td class="p-3">告訴讀者我學到了什麼（高點）</td>
+                                <td class="p-3">讓情感靜靜落地（餘韻）</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50">
+                                <td class="p-3 font-medium">語氣</td>
+                                <td class="p-3">頓悟、內省</td>
+                                <td class="p-3">平靜、留白</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50">
+                                <td class="p-3 font-medium">位置</td>
+                                <td class="p-3">倒數第二段</td>
+                                <td class="p-3">最後一段</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-3 font-medium">範例</td>
+                                <td class="p-3 text-red-600">「我這才懂，奶奶的愛藏在湯匙的聲音裡。」</td>
+                                <td class="p-3 text-red-600">「那香氣不再，但愛仍在。」</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 頁腳 -->
+        <footer class="text-center text-gray-500 mt-16 pb-8 text-sm">
+            <p>© 高中國文寫作課教材/一雙編修</p>
+        </footer>
+
+    </div>
+</body>
+</html>
